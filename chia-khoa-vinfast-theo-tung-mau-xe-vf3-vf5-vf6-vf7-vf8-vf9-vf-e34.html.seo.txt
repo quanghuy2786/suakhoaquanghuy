@@ -1,2 +1,0 @@
-TITLE	Chìa khóa ô tô VinFast theo từng mẫu xe — VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34 dùng chìa nào, mất hết làm lại ra sao | Sửa Khóa Quang Huy
-DESC	Cả 7 mẫu VinFast VF 3, VF 5, VF 6, VF 7, VF 8, VF 9 và VF e34 đều dùng smartkey làm chìa chính, chỉ khác cách khởi động và vị trí đặt chìa khi pin yếu — và mất hết chìa thì làm lại ra sao, cần chuẩn bị gì.
